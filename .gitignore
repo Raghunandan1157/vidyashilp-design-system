@@ -1,0 +1,25 @@
+# PII — never commit raw student/staff data
+Data/
+.remember/
+
+# Tooling caches
+.code-review-graph/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# Node
+node_modules/
+
+# Vercel
+.vercel/
+
+# Local env
+.env
+.env.*
+!.env.example
